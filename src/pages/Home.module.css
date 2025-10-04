@@ -1,0 +1,16 @@
+/* Home page specific styles */
+.homeContainer {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+@media (min-width: 640px) {
+  .homeContainer {
+    padding: 1.5rem;
+    gap: 3.5rem;
+  }
+}

@@ -1,0 +1,52 @@
+/* HeroSlider specific styles */
+.sliderContainer {
+  position: relative;
+  overflow: hidden;
+}
+
+.sliderWrapper {
+  position: relative;
+}
+
+.carousel {
+  position: relative;
+}
+
+.carouselContent {
+  overflow: hidden;
+}
+
+.slidesContainer {
+  display: flex;
+  margin-left: -1rem;
+}
+
+.slide {
+  min-width: 0;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: 100%;
+  padding-left: 1rem;
+}
+
+@media (min-width: 768px) {
+  .slide {
+    flex-basis: 33.333333%;
+  }
+}
+
+.slideLink {
+  height: 20rem;
+  width: 100%;
+  position: relative;
+  display: block;
+  text-decoration: none;
+}
+
+.slideImage {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 1rem;
+}
